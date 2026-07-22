@@ -1,0 +1,7 @@
+import 'package:flutter/material.dart';
+import 'package:homework/app.dart';
+
+void main() {
+  runApp(const MainApp());
+}
+
